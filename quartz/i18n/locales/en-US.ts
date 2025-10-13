@@ -25,6 +25,9 @@ export default {
       title: "Backlinks",
       noBacklinksFound: "No backlinks found",
     },
+    breadcrumbs: {
+      home: "Home",
+    },
     themeToggle: {
       lightMode: "Light mode",
       darkMode: "Dark mode",

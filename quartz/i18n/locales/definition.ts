@@ -28,6 +28,9 @@ export interface Translation {
       title: string
       noBacklinksFound: string
     }
+    breadcrumbs: {
+      home: string
+    }
     themeToggle: {
       lightMode: string
       darkMode: string
